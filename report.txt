@@ -1,0 +1,64 @@
+(50, 14)
+<class 'pandas.DataFrame'>
+RangeIndex: 50 entries, 0 to 49
+Data columns (total 14 columns):
+ #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   Unnamed: 0      50 non-null     int64  
+ 1   title           50 non-null     str    
+ 2   artist/s        50 non-null     str    
+ 3   danceability    50 non-null     float64
+ 4   energy          50 non-null     float64
+ 5   key             50 non-null     int64  
+ 6   loudness        50 non-null     float64
+ 7   mode            50 non-null     int64  
+ 8   speechiness     50 non-null     float64
+ 9   acousticness    50 non-null     float64
+ 10  valence         50 non-null     float64
+ 11  tempo           50 non-null     float64
+ 12  duration_ms     50 non-null     int64  
+ 13  time_signature  50 non-null     int64  
+dtypes: float64(7), int64(5), str(2)
+memory usage: 6.6 KB
+Unnamed: 0        0
+title             0
+artist/s          0
+danceability      0
+energy            0
+key               0
+loudness          0
+mode              0
+speechiness       0
+acousticness      0
+valence           0
+tempo             0
+duration_ms       0
+time_signature    0
+dtype: int64
+Колонка> среднее; медиана; отклонение
+danceability> 0.68; 0.69; 0.10
+energy> 0.83; 0.84; 0.08
+loudness> -3.50; -3.58; 1.55
+speechiness> 0.09; 0.06; 0.06
+acousticness> 0.09; 0.06; 0.09
+valence> 0.58; 0.58; 0.17
+tempo> 124.32; 120.46; 21.25
+duration_ms> 202255.64; 201773.00; 21172.28
+key
+9     6
+2     6
+5     5
+6     5
+10    5
+7     5
+1     5
+4     4
+11    3
+0     3
+8     2
+3     1
+Name: count, dtype: int64
+mode
+0    27
+1    23
+Name: count, dtype: int64
